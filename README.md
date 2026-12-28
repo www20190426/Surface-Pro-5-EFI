@@ -1,21 +1,36 @@
 # macOS Monterey EFI for Surface Pro 5
 
 * **型号**：Surface Pro 5 (1796)
-* **处理器**：Intel Core i7-7660U
+* **处理器**：Intel Core i5-7300U
 * **显卡**：Intel Iris Plus Graphics 640
 * **系统**：macOS Monterey 12.5 (21G72)
-* **引导工具**：OpenCore 1.0.4
-* **作者**：介导鱼苗
-* **基于**：[【完美黑果】微软Surface Pro 5笔记本EFI引导文件分享 - 远景论坛](https://bbs.pcbeta.com/viewthread-2046955-1-1.html)
+* **基于**：MediateFrystal/Surface-Pro-5-EFI
+* **硬件概览：**
+* **型号名称：**	MacBook Pro
+* **型号标识符：**	MacBookPro14,1
+* **处理器名称：**	双核Intel Core i5
+* **处理器速度：**	2.71 GHz
+* **处理器数目：**	1
+* **核总数：**	2
+* **L2缓存（每个核）：**	256 KB
+* **L3缓存：**	3 MB
+* **超线程技术：**	已启用
+* **内存：**	8 GB
+* **系统固件版本：**	529.140.2.0.0
+* **操作系统加载程序版本：**	540.120.3~37
+* **SMC版本（系统）：**	2.43f10
+* **序列号（系统）：**	*
+* **硬件UUID：**	3083926D-374C-53B4-9DC8-6391EC549B0D
+* **预置UDID：**	3083926D-374C-53B4-9DC8-6391EC549B0D
+
 
 ## 下载
 
-* **版本 7**  
+* **基础**  
   **EFI 12.5 Mod 7.7z**
-
-  * [**蓝奏云**](https://www.lanzout.com/irWWH3e8vufc)  
   * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)  
-
+* **增加wifi支持**
+  * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)
 ## 正常工作
 
 * **Type Cover 键盘、触摸板及触摸板手势**
@@ -45,7 +60,8 @@
 ## 未测试
 
 * 我没有其他可供测试的配件了
-
+## 序列号检查
+** https://checkcoverage.apple.com/user-consent?locale=zh_CN
 ## 参考文献
 
 **[1] 【完美黑果】微软Surface Pro 5笔记本EFI引导文件分享. *微软Surface Pro 5.zip* [DB/OL]. 远景论坛，2025. https://bbs.pcbeta.com/viewthread-2046955-1-1.html**  
