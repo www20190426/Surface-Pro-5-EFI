@@ -1,8 +1,8 @@
 # macOS Monterey EFI for Surface Pro 5
 
-* **型号**：Surface Pro 5 (1796)
+* **型号**：Surface Pro 5 
 * **处理器**：Intel Core i5-7300U
-* **显卡**：Intel Iris Plus Graphics 640
+* **显卡**：Intel Iris Plus Graphics 620
 * **系统**：macOS Monterey 12.5 (21G72)
 * **基于**：MediateFrystal/Surface-Pro-5-EFI
 * **硬件概览：**
@@ -30,7 +30,9 @@
   **EFI 12.5 Mod 7.7z**
   * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)  
 * **增加wifi支持**
-  * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)
+  * AirportMarvell（Marvell 88W8897 内置 Wi-Fi）：
+  * https://github.com/Xiufeng-dev/AirportMarvell/releases/latest SP5 下
+  * Monterey 档：AirportMarvell-88W8897-macOS12-Monterey-20261221-V1.1.0-Release.zip
 ## 正常工作
 
 * **Type Cover 键盘、触摸板及触摸板手势**
@@ -42,20 +44,17 @@
 * **麦克风**
 * **侧边按钮**
 * **丝滑的亮度调节**
-* **触屏^^**
 * **直边有一个按钮的 Surface Pen 触控笔**
-* **Surface Dock 1（包括USB、电源、mini DP和以太网接口）**
 
-**触屏^^：需要手动配置才工作**
 
-* 下载 [Xiashangning/IPTSDaemon](https://github.com/Xiashangning/IPTSDaemon)。用终端运行 `install_daemon.sh`，运行后立刻生效。
+
 
 ## 不工作
 
 * **前后摄像头**
 * **内置无线网卡（WiFi 蓝牙）**
 * **Surface Pen 触控笔 压力感应**
-* **Surface Dock 1 上的 3.5mm 接口**
+
 
 ## 未测试
 
