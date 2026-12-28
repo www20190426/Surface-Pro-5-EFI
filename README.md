@@ -44,7 +44,6 @@
 * **麦克风**
 * **侧边按钮**
 * **丝滑的亮度调节**
-* **直边有一个按钮的 Surface Pen 触控笔**
 * **内置wifi**
 
 
@@ -55,13 +54,14 @@
 * **内置无线网卡（蓝牙）**
 * **Surface Pen 触控笔 压力感应**
 * **内置wifi在找不到wifi5G频段**
-* **外接minidpzh**转dvi无显示
+* **外接minidp转dvi无显示**
   
 ## bug
 * **休眠后wifi不工作，需要重启**
 
 ## 未测试
 
+* **触摸和笔没测试** 
 * 我没有其他可供测试的配件了
 ## 序列号检查
 ** https://checkcoverage.apple.com/user-consent?locale=zh_CN
