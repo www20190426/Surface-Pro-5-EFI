@@ -13,7 +13,7 @@
 ## 下载
 
 
-* **surfacepro5 i5+8g+256G EFI**
+* **surfacepro5 i5+8g+256G+AirportMarvell-88W8897 EFI **
   * 下载 [**GitHub Releases**](https://github.com/www20190426/Surface-Pro-5-EFI/releases/download/surfacepro5-wifi/EFI-surfacepro5-i5.zip)
   * 需要自己生成MLB、SystemSerialNumber、 SystemUUID等信息，填入config.plist文件中。
 ## 正常工作
@@ -27,7 +27,7 @@
 * **麦克风**
 * **侧边按钮**
 * **丝滑的亮度调节**
-* **内置wifi**
+* **内置wifi AirportMarvell-88W8897**
 
 
 
