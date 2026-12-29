@@ -28,49 +28,7 @@
 
 * **surfacepro5 i5+8g+256G EFI**
   * 下载 [**GitHub Releases**](https://github.com/www20190426/Surface-Pro-5-EFI/releases/download/surfacepro5-wifi/EFI-surfacepro5-i5.zip)
-  * 需要自己生成MLB SystemSerialNumber SystemUUID等信息，填入config.plist文件中。
-      ···
-  <key>PlatformInfo</key>
-	<dict>
-		<key>Automatic</key>
-		<true/>
-		<key>CustomMemory</key>
-		<false/>
-		<key>Generic</key>
-		<dict>
-			<key>AdviseFeatures</key>
-			<false/>
-			<key>MLB</key>
-			<string>*</string>
-			<key>MaxBIOSVersion</key>
-			<false/>
-			<key>ProcessorType</key>
-			<integer>0</integer>
-			<key>ROM</key>
-			<data>xmeVjcsU</data>
-			<key>SpoofVendor</key>
-			<true/>
-			<key>SystemMemoryStatus</key>
-			<string>Auto</string>
-			<key>SystemProductName</key>
-			<string>MacBookPro14,1</string>
-			<key>SystemSerialNumber</key>
-			<string>*</string>
-			<key>SystemUUID</key>
-			<string>*</string>
-		</dict>
-		<key>UpdateDataHub</key>
-		<true/>
-		<key>UpdateNVRAM</key>
-		<true/>
-		<key>UpdateSMBIOS</key>
-		<true/>
-		<key>UpdateSMBIOSMode</key>
-		<string>Create</string>
-		<key>UseRawUuidEncoding</key>
-		<false/>
-	</dict>
-    ···
+  * 需要自己生成MLB、SystemSerialNumber、 SystemUUID等信息，填入config.plist文件中。
 ## 正常工作
 
 * **Type Cover 键盘、触摸板及触摸板手势**
