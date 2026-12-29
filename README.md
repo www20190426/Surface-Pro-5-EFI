@@ -4,7 +4,7 @@
 * **处理器**：Intel Core i5-7300U
 * **显卡**：Intel Iris Plus Graphics 620
 * **系统**：macOS Monterey 12.5 (21G72)
-* **基于**：MediateFrystal/Surface-Pro-5-EFI
+* **基于**：MediateFrystal/Surface-Pro-5-EFI+ Xiufeng-dev/AirportMarvell
 * **硬件概览：**
 * **型号名称：**	MacBook Pro
 * **型号标识符：**	MacBookPro14,1
