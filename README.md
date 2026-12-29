@@ -29,7 +29,7 @@
 * **surfacepro5 i5+8g+256G EFI**
   * 下载 [**GitHub Releases**](https://github.com/www20190426/Surface-Pro-5-EFI/releases/download/surfacepro5-wifi/EFI-surfacepro5-i5.zip)
   * 需要自己生成MLB SystemSerialNumber SystemUUID等信息，填入config.plist文件中。
-  
+      ···
   <key>PlatformInfo</key>
 	<dict>
 		<key>Automatic</key>
@@ -70,6 +70,7 @@
 		<key>UseRawUuidEncoding</key>
 		<false/>
 	</dict>
+    ···
 ## 正常工作
 
 * **Type Cover 键盘、触摸板及触摸板手势**
