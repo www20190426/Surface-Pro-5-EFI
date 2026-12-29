@@ -68,5 +68,4 @@
   * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)  
 * **增加wifi支持**
   * AirportMarvell（Marvell 88W8897 内置 Wi-Fi）：
-   [**GitHub Releases**]((https://github.com/Xiufeng-dev/AirportMarvell/releases/latest SP5) 下
-   Monterey 档：(AirportMarvell-88W8897-macOS12-Monterey-20261221-V1.1.0-Release.zip)
+   [**GitHub Releases**](https://github.com/Xiufeng-dev/AirportMarvell/releases/latest) 下Monterey档：(AirportMarvell-88W8897-macOS12-Monterey-20261221-V1.1.0-Release.zip)
