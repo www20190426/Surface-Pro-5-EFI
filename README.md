@@ -25,15 +25,11 @@
 
 ## 下载
 
-* **基础**  
-  **EFI 12.5 Mod 7.7z**
-  * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)  
-* **增加wifi支持**
-  * AirportMarvell（Marvell 88W8897 内置 Wi-Fi）：
-   https://github.com/Xiufeng-dev/AirportMarvell/releases/latest SP5 下
-   Monterey 档：AirportMarvell-88W8897-macOS12-Monterey-20261221-V1.1.0-Release.zip
+
 * **surfacepro5 i5+8g+256G EFI**
-  需要自己生成MLB SystemSerialNumber SystemUUID等信息，填入config.plist文件中。
+  *下载 [**GitHub Releases**](https://github.com/www20190426/Surface-Pro-5-EFI/releases/download/surfacepro5-wifi/EFI-surfacepro5-i5.zip
+  *需要自己生成MLB SystemSerialNumber SystemUUID等信息，填入config.plist文件中。
+  
   <key>PlatformInfo</key>
 	<dict>
 		<key>Automatic</key>
@@ -108,12 +104,10 @@
 ** https://checkcoverage.apple.com/user-consent?locale=zh_CN
 ## 参考文献
 
-**[1] 【完美黑果】微软Surface Pro 5笔记本EFI引导文件分享. *微软Surface Pro 5.zip* [DB/OL]. 远景论坛，2025. https://bbs.pcbeta.com/viewthread-2046955-1-1.html**  
-
-**[2] 【EFI分享】Surface Pro 2017（sp5）10.15 HiDPI可用EFI出炉！ *EFI 15.4.zip* [DB/OL]. 远景论坛，2019. https://bbs.pcbeta.com/forum.php?mod=viewthread&tid=1830095**  
-
-**[3] Microsoft Surface Pro 5 (1796) open core - DSDT & Patch Requests. *Surface-Pro-5-1796-EFI.zip* [DB/OL]. Olarila Hackintosh Forum，2023. https://olarila.com/topic/31985-microsoft-surface-pro-5-1796-open-core/**  
-
-**[4] MrHomebrew/Surface-Pro-2017-OpenCore-EFI. *Surface-Pro-2017-OpenCore-EFI-master.zip* [G/OL]. GitHub，2020. https://github.com/MrHomebrew/Surface-Pro-2017-OpenCore-EFI**  
-
-**[5] [22/07/09更新]Surface pro6 OC0.82-mod 12.4电池按键触屏可用. *EFI-OC0.75-Mod-Monterey12.0.1含主题及安全启动.zip* [DB/OL]. 远景论坛, 2021. https://bbs.pcbeta.com/viewthread&tid=1884975**
+* **基础**  
+  **EFI 12.5 Mod 7.7z**
+  * [**GitHub Releases**](https://github.com/MediateFrystal/Surface-Pro-5-EFI/releases)  
+* **增加wifi支持**
+  * AirportMarvell（Marvell 88W8897 内置 Wi-Fi）：
+   [**GitHub Releases**]((https://github.com/Xiufeng-dev/AirportMarvell/releases/latest SP5) 下
+   Monterey 档：(AirportMarvell-88W8897-macOS12-Monterey-20261221-V1.1.0-Release.zip)
